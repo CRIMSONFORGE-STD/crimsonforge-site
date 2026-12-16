@@ -49,9 +49,13 @@ No computador, copie `.env.example` para `.env.local` (ignorado pelo git). No si
 
 Se trocar de serviço, atualize o trecho "Com quem compartilhamos" do aviso de privacidade.
 
+## Hospedagem (Netlify)
+
+O `netlify.toml` já define o build (`npm run build`), a pasta publicada (`dist`), o Node 22 e cabeçalhos de segurança. No Netlify: **Add new site → Import an existing project**, escolha o repositório no GitHub e a branch `main`; as configurações são lidas do arquivo. Depois, em **Site configuration → Environment variables**, cadastre `VITE_CONTACT_ENDPOINT` (e `VITE_CONTACT_ACCESS_KEY`, se houver) e refaça o deploy. Cada push na `main` publica sozinho.
+
 ## Pendências
 
-- Definir a hospedagem e o formulário (variáveis acima).
+- Definir o serviço do formulário (variáveis acima) e o domínio próprio.
 - Links reais de X, YouTube, Discord, Steam e itch.io: em `src/data/links.ts`, troque `href: null` pelo endereço (enquanto for `null`, o site mostra "Em breve").
 - Arte do jogo, frases e fotos da equipe.
 - Revisar o aviso de privacidade com alguém da área jurídica antes de divulgar o site.
