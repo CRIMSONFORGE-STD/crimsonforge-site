@@ -1,13 +1,5 @@
 import type { Dict } from './types';
 
-const gameTpl = (n: number) => ({
-  art: `Game art ${n}`,
-  status: '[Game status]',
-  name: `[Game name ${n}]`,
-  tagline: '[One sentence that explains the game and what makes it unique.]',
-  meta: '[Genre] · [Platforms]',
-});
-
 const memberTpl = (n: number) => ({
   photo: `Photo ${n}`,
   name: '[Name]',
@@ -18,6 +10,8 @@ const memberTpl = (n: number) => ({
 export const en: Dict = {
   nav: {
     ariaLabel: 'Main',
+    menuOpen: 'Open menu',
+    menuClose: 'Close menu',
     games: 'Games',
     studio: 'Studio',
     process: 'Process',
@@ -39,14 +33,24 @@ export const en: Dict = {
   },
   games: {
     title: 'Our games',
-    lead: "The studio's titles live here. Replace the bracketed text and drop each game's art into its slot.",
-    items: [gameTpl(1), gameTpl(2), gameTpl(3)],
+    lead: "We're forging our first game. Follow its development.",
+    items: [
+      {
+        art: 'Art coming soon',
+        status: 'In development',
+        name: 'Stairway to Tony',
+        tagline:
+          'A 2D precision platformer that pays tribute to dogs: every jump demands accuracy, and every fall is just another attempt.',
+        meta: '2D precision platformer · PC',
+        links: [],
+      },
+    ],
   },
   studio: {
     titleStart: 'A studio built on heat and',
     titleAccent: 'detail',
     p1: 'The CrimsonForge logo blends two colors that alternate like flames in motion. That is how we think about our games: rhythm, contrast and an identity you recognize from afar.',
-    p2: "[Tell the studio's story here: who founded it, where you come from and what you want to deliver to players.]",
+    p2: 'Founded by Márcio Bueno, the studio was born from a long-held dream: making games, driven by a love for the video game industry and the incredible experiences games have given us. In the beginning, the studio was led by Márcio and André Ramos, longtime friends, and it came to delight players with its projects.',
     pillars: [
       { title: 'Gameplay first', text: 'Every mechanic must be fun before it is pretty.' },
       { title: 'Strong identity', text: 'Art, sound and interface tell the same story.' },
@@ -65,7 +69,10 @@ export const en: Dict = {
   },
   team: {
     title: 'Who forges',
-    members: [memberTpl(1), memberTpl(2), memberTpl(3)],
+    members: [
+      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Co-Founder & Lead Developer/Artist' },
+      { ...memberTpl(2), name: 'André Ramos', role: 'Co-Founder & Lead Game Designer' },
+    ],
   },
   jobs: {
     title: 'Work with us',

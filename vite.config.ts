@@ -7,7 +7,8 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   base: './',
   plugins: [react()],
-  server: { port: 5173 },
+  // usePolling: no Windows, o watcher nativo às vezes perde edições feitas por ferramentas externas
+  server: { port: 5173, watch: { usePolling: true, interval: 250 } },
   build: {
     rollupOptions: {
       input: {

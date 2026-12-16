@@ -1,13 +1,5 @@
 import type { Dict } from './types';
 
-const gameTpl = (n: number) => ({
-  art: `Arte do jogo ${n}`,
-  status: '[Status do jogo]',
-  name: `[Nome do jogo ${n}]`,
-  tagline: '[Uma frase que explique o jogo e o que o torna único.]',
-  meta: '[Gênero] · [Plataformas]',
-});
-
 const memberTpl = (n: number) => ({
   photo: `Foto ${n}`,
   name: '[Nome]',
@@ -18,6 +10,8 @@ const memberTpl = (n: number) => ({
 export const pt: Dict = {
   nav: {
     ariaLabel: 'Principal',
+    menuOpen: 'Abrir menu',
+    menuClose: 'Fechar menu',
     games: 'Jogos',
     studio: 'Estúdio',
     process: 'Processo',
@@ -39,14 +33,24 @@ export const pt: Dict = {
   },
   games: {
     title: 'Nossos jogos',
-    lead: 'Os títulos do estúdio ficam aqui. Troque os textos entre colchetes e solte a arte de cada jogo no espaço indicado.',
-    items: [gameTpl(1), gameTpl(2), gameTpl(3)],
+    lead: 'Estamos forjando nosso primeiro jogo. Acompanhe o desenvolvimento.',
+    items: [
+      {
+        art: 'Arte em breve',
+        status: 'Em desenvolvimento',
+        name: 'Stairway to Tony',
+        tagline:
+          'Um jogo de plataforma 2D de precisão em homenagem aos cachorros: cada salto exige exatidão e cada queda é só mais uma tentativa.',
+        meta: 'Plataforma de precisão 2D · PC',
+        links: [],
+      },
+    ],
   },
   studio: {
     titleStart: 'Um estúdio feito de calor e',
     titleAccent: 'detalhe',
     p1: 'A logo da CrimsonForge mistura duas cores que se alternam, como chamas em movimento. É assim que pensamos nossos jogos: ritmo, contraste e uma identidade que você reconhece de longe.',
-    p2: '[Conte aqui a história do estúdio: quem fundou, de onde vocês vêm e o que querem entregar para quem joga.]',
+    p2: 'Fundado por Márcio Bueno, o estúdio nasceu de um sonho antigo: desenvolver jogos, movido pelo amor à indústria de videogames e pelas experiências incríveis que os jogos nos proporcionaram. No início, o estúdio era conduzido por Márcio e por André Ramos, amigos de longa data, e veio para encantar quem joga com seus projetos.',
     pillars: [
       { title: 'Jogabilidade primeiro', text: 'Cada mecânica precisa ser divertida antes de ser bonita.' },
       { title: 'Identidade forte', text: 'Arte, som e interface contam a mesma história.' },
@@ -65,7 +69,10 @@ export const pt: Dict = {
   },
   team: {
     title: 'Quem forja',
-    members: [memberTpl(1), memberTpl(2), memberTpl(3)],
+    members: [
+      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Cofundador e Lead Developer/Artist' },
+      { ...memberTpl(2), name: 'André Ramos', role: 'Cofundador e Lead Game Designer' },
+    ],
   },
   jobs: {
     title: 'Trabalhe conosco',

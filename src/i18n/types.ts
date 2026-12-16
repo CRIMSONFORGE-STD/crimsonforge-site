@@ -6,6 +6,8 @@ export interface Game {
   name: string;
   tagline: string;
   meta: string;
+  /** Botões do card (Steam, itch.io, ...). Vazio enquanto o jogo não tem página de loja. */
+  links: { label: string; href: string }[];
 }
 
 export interface Pillar {
@@ -29,6 +31,8 @@ export interface Member {
 export interface Dict {
   nav: {
     ariaLabel: string;
+    menuOpen: string;
+    menuClose: string;
     games: string;
     studio: string;
     process: string;
