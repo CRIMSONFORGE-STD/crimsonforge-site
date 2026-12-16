@@ -71,7 +71,7 @@ export const en: Dict = {
   team: {
     title: 'Who forges',
     members: [
-      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Co-Founder & Lead Developer/Artist' },
+      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Co-Founder & Lead Developer/Artist', bio: 'Co-founder of the studio and developer/artist.' },
       { ...memberTpl(2), name: 'André Ramos', role: 'Co-Founder & Lead Game Designer' },
     ],
   },

@@ -71,7 +71,7 @@ export const pt: Dict = {
   team: {
     title: 'Quem forja',
     members: [
-      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Cofundador e Lead Developer/Artist' },
+      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Cofundador e Lead Developer/Artist', bio: 'Cofundador do estúdio e desenvolvedor/artista.' },
       { ...memberTpl(2), name: 'André Ramos', role: 'Cofundador e Lead Game Designer' },
     ],
   },
