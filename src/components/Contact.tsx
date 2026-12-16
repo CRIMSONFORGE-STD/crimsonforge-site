@@ -3,6 +3,7 @@ import type { Dict, Lang } from '../i18n/types';
 import type { Links } from '../routes';
 import { CONTACT_EMAIL, SOCIAL_LINKS } from '../data/links';
 import { sendContact } from '../lib/contact';
+import { ExternalLinkItem } from './ExternalLinkItem';
 
 type Status = 'idle' | 'sending' | 'success' | 'error';
 
@@ -53,7 +54,7 @@ export function Contact({ t, lang, links }: { t: Dict; lang: Lang; links: Links 
             <h3>{contact.follow}</h3>
             <div className="socials">
               {SOCIAL_LINKS.map((l) => (
-                <a className="chip chip-lg" href={l.href} key={l.label}>{l.label}</a>
+                <ExternalLinkItem className="chip chip-lg" link={l} soon={t.soon} key={l.label} />
               ))}
             </div>
           </div>

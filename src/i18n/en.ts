@@ -23,6 +23,7 @@ export const en: Dict = {
     switchLang: 'pt-BR',
   },
   brandLogoAlt: 'CrimsonForge Interactive logo',
+  soon: 'Coming soon',
   hero: {
     titleStart: 'Games forged',
     titleAccent: 'in fire',

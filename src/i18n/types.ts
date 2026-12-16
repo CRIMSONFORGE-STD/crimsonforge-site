@@ -50,6 +50,8 @@ export interface Dict {
     switchLang: string;
   };
   brandLogoAlt: string;
+  /** Selo exibido em links que ainda não existem. */
+  soon: string;
   hero: {
     titleStart: string;
     titleAccent: string;

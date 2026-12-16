@@ -52,6 +52,6 @@ Se trocar de serviço, atualize o trecho "Com quem compartilhamos" do aviso de p
 ## Pendências
 
 - Definir a hospedagem e o formulário (variáveis acima).
-- Links reais de Instagram, X, YouTube, Discord, Steam e itch.io (`src/data/links.ts`).
+- Links reais de X, YouTube, Discord, Steam e itch.io: em `src/data/links.ts`, troque `href: null` pelo endereço (enquanto for `null`, o site mostra "Em breve").
 - Arte do jogo, frases e fotos da equipe.
 - Revisar o aviso de privacidade com alguém da área jurídica antes de divulgar o site.

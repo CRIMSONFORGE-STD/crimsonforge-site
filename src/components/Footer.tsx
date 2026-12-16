@@ -2,6 +2,7 @@ import type { Dict } from '../i18n/types';
 import type { Links } from '../routes';
 import logo from '../assets/logo-crimsonforge.jpg';
 import { SOCIAL_LINKS } from '../data/links';
+import { ExternalLinkItem } from './ExternalLinkItem';
 
 export function Footer({ t, links }: { t: Dict; links: Links }) {
   const { footer } = t;
@@ -20,7 +21,7 @@ export function Footer({ t, links }: { t: Dict; links: Links }) {
       </div>
       <div className="foot-social">
         {SOCIAL_LINKS.map((l) => (
-          <a href={l.href} key={l.label}>{l.label}</a>
+          <ExternalLinkItem link={l} soon={t.soon} key={l.label} />
         ))}
       </div>
     </footer>
