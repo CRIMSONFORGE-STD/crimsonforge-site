@@ -1,0 +1,12 @@
+# Pacote de passagem do design (fontes .dc.html e notas); fica só na máquina local
+handoff/
+
+# Configuração local do Claude Code
+.claude/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
