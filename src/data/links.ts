@@ -1,3 +1,6 @@
+/** E-mail público do estúdio (contato e vagas). Troque aqui quando houver um e-mail com domínio próprio. */
+export const CONTACT_EMAIL = 'crimsonforgestdio@gmail.com';
+
 /** Links externos. Troque pelos endereços reais do estúdio (hoje apontam para a página inicial de cada plataforma). */
 export const STORE_LINKS = [
   { label: 'Steam', href: 'https://store.steampowered.com' },

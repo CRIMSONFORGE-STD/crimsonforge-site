@@ -1,4 +1,5 @@
 import type { Dict } from '../i18n/types';
+import { CONTACT_EMAIL } from '../data/links';
 
 export function Jobs({ t }: { t: Dict }) {
   const { jobs } = t;
@@ -8,7 +9,7 @@ export function Jobs({ t }: { t: Dict }) {
         <div className="jobs-copy">
           <h2>{jobs.title}</h2>
           <p>{jobs.text}</p>
-          <p className="mail">{jobs.email}</p>
+          <a className="mail" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
         </div>
         <a className="btn btn-primary" href="#contact">{jobs.cta}</a>
       </div>

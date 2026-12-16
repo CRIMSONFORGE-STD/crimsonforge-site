@@ -1,4 +1,5 @@
 import type { Dict } from './types';
+import { CONTACT_EMAIL } from '../data/links';
 
 const memberTpl = (n: number) => ({
   photo: `Photo ${n}`,
@@ -17,7 +18,6 @@ export const en: Dict = {
     process: 'Process',
     team: 'Team',
     cta: 'Get in touch',
-    switchHref: '../',
     switchText: 'PT',
     switchAria: 'Ler este site em português',
     switchLang: 'pt-BR',
@@ -77,20 +77,23 @@ export const en: Dict = {
   jobs: {
     title: 'Work with us',
     text: 'We have no open positions right now, but we always want to meet talented people. Send your portfolio and tell us what you would like to create with us.',
-    email: '[jobs@yourdomain.com]',
     cta: 'Send portfolio',
   },
   contact: {
     title: "Let's talk",
     text: 'Partnerships, press, publishing or jobs: write to the studio and we will reply as soon as we can.',
-    email: '[contact@yourdomain.com]',
     follow: 'Follow the studio',
     form: {
       name: 'Your name',
       email: 'Email',
       message: 'Message',
+      consentBefore: 'I have read and agree to the ',
+      consentLink: 'Privacy Notice',
+      consentAfter: '.',
       send: 'Send message',
-      pending: 'This form is not connected to a sending service yet. Please write to the email address shown.',
+      sending: 'Sending…',
+      success: "Message sent! We'll reply soon.",
+      errorBefore: "We couldn't send it right now. Please try again or write to ",
     },
   },
   footer: {
@@ -99,5 +102,71 @@ export const en: Dict = {
     studio: 'Studio',
     jobs: 'Work with us',
     contact: 'Contact',
+    privacy: 'Privacy',
+  },
+  privacy: {
+    title: 'Privacy Notice',
+    updated: 'Last updated: December 15, 2026',
+    sections: [
+      {
+        title: 'Who we are',
+        paragraphs: [
+          `This website is run by CrimsonForge Interactive, a video game studio. For anything about privacy and personal data, write to ${CONTACT_EMAIL}.`,
+        ],
+      },
+      {
+        title: 'What data we process',
+        paragraphs: ['We only process what you choose to send us:'],
+        list: [
+          'Contact form and email: your name, email address and the content of your message. We use this only to reply to you.',
+          'Browsing: this website does not use cookies, does not use analytics or advertising tools, and does not track what each visitor does. Text fonts are served by the site itself, with no requests to third parties.',
+          'Technical logs: our hosting provider may keep technical access data, such as IP address and time of visit, for security and to run the service.',
+        ],
+      },
+      {
+        title: 'What we use it for and the legal basis',
+        paragraphs: [
+          "We use your data to read and answer messages, partnership proposals, press requests and job applications. The legal basis is your consent, given when you tick the box on the form, or your own request to contact the studio (Brazil's General Data Protection Law, LGPD, art. 7). We do not sell your data and do not use it for advertising.",
+        ],
+      },
+      {
+        title: 'Who we share it with',
+        paragraphs: [
+          "Only with those who make the site work: the hosting provider and the service that delivers form messages to the studio's email. They process the data only for that purpose.",
+        ],
+      },
+      {
+        title: 'How long we keep it',
+        paragraphs: [
+          'We keep messages for as long as needed to handle your contact and to meet legal obligations. You can ask us to delete them at any time.',
+        ],
+      },
+      {
+        title: 'Your rights',
+        paragraphs: ['Under the LGPD (art. 18), you can ask at any time for:'],
+        list: [
+          'confirmation that we process your data, and access to it;',
+          'correction of incomplete or outdated data;',
+          'anonymization, blocking or deletion of data;',
+          'portability, information about sharing, and withdrawal of consent.',
+        ],
+      },
+      {
+        title: 'How to exercise your rights',
+        paragraphs: [
+          `Write to ${CONTACT_EMAIL}. If you believe your data was handled improperly, you can also complain to Brazil's National Data Protection Authority (ANPD).`,
+        ],
+      },
+      {
+        title: 'Links to other sites',
+        paragraphs: [
+          'This site links to Steam, itch.io, Instagram, X, YouTube and Discord. Each has its own privacy policy, and we do not control what they do with your data.',
+        ],
+      },
+      {
+        title: 'Changes to this notice',
+        paragraphs: ['If anything changes, we will update this page and the date at the top.'],
+      },
+    ],
   },
 };

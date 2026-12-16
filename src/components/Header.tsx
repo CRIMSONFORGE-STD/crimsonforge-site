@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import type { Dict } from '../i18n/types';
+import type { Links } from '../routes';
 import logo from '../assets/logo-crimsonforge.jpg';
 
-export function Header({ t }: { t: Dict }) {
+export function Header({ t, links }: { t: Dict; links: Links }) {
   const { nav } = t;
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
@@ -19,7 +20,7 @@ export function Header({ t }: { t: Dict }) {
 
   return (
     <header className="site-header">
-      <a className="brand" href="#top" onClick={close}>
+      <a className="brand" href={links.anchor('top')} onClick={close}>
         <img src={logo} alt={t.brandLogoAlt} />
         <span className="brand-name">
           CrimsonForge <span>Interactive</span>
@@ -38,12 +39,12 @@ export function Header({ t }: { t: Dict }) {
         <span />
       </button>
       <nav id="site-nav" className={open ? 'site-nav open' : 'site-nav'} aria-label={nav.ariaLabel}>
-        <a href="#games" onClick={close}>{nav.games}</a>
-        <a href="#studio" onClick={close}>{nav.studio}</a>
-        <a href="#process" onClick={close}>{nav.process}</a>
-        <a href="#team" onClick={close}>{nav.team}</a>
-        <a className="nav-cta" href="#contact" onClick={close}>{nav.cta}</a>
-        <a className="lang" href={nav.switchHref} hrefLang={nav.switchLang} lang={nav.switchLang} aria-label={nav.switchAria}>
+        <a href={links.anchor('games')} onClick={close}>{nav.games}</a>
+        <a href={links.anchor('studio')} onClick={close}>{nav.studio}</a>
+        <a href={links.anchor('process')} onClick={close}>{nav.process}</a>
+        <a href={links.anchor('team')} onClick={close}>{nav.team}</a>
+        <a className="nav-cta" href={links.anchor('contact')} onClick={close}>{nav.cta}</a>
+        <a className="lang" href={links.other} hrefLang={nav.switchLang} lang={nav.switchLang} aria-label={nav.switchAria}>
           {nav.switchText}
         </a>
       </nav>

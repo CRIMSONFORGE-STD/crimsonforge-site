@@ -260,3 +260,29 @@ h3 { font-weight: 800; }
 }
 
 .section-head { display: flex; flex-direction: column; gap: 12px; }
+
+/* ---------- E-mail como link ---------- */
+a.mail { align-self: flex-start; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line-3); }
+a.mail:hover { text-decoration-color: var(--crimson-light); }
+
+/* ---------- Formulário: isca anti-robô, consentimento e estados ---------- */
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.contact-form .consent {
+  display: flex; align-items: flex-start; gap: 12px; font-size: 14px; font-weight: 500; color: var(--text-2); cursor: pointer;
+}
+.contact-form .consent input { width: 20px; height: 20px; margin: 2px 0 0; flex: none; accent-color: var(--crimson); }
+.contact-form .consent a { color: var(--crimson-light); text-decoration: underline; text-underline-offset: 3px; }
+.contact-form button:disabled { opacity: .6; cursor: progress; }
+.contact-form input:disabled, .contact-form textarea:disabled { opacity: .6; }
+.form-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.form-note.success { color: #8fd9a8; }
+.form-note.error { color: var(--crimson-light); }
+
+/* ---------- Aviso de privacidade ---------- */
+.privacy { max-width: 860px; gap: 32px; }
+.privacy h1 { font-weight: 900; font-size: clamp(44px, 7vw, 72px); line-height: 0.95; letter-spacing: 1px; }
+.privacy .updated { margin-top: 12px; font-size: 14px; color: var(--text-3); }
+.privacy-block { display: flex; flex-direction: column; gap: 10px; }
+.privacy-block h2 { font-size: clamp(26px, 3.4vw, 32px); letter-spacing: 1px; }
+.privacy-block p, .privacy-block li { font-size: 17px; color: var(--text-2); }
+.privacy-block ul { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }

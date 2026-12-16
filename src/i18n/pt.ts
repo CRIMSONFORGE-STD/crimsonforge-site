@@ -1,4 +1,5 @@
 import type { Dict } from './types';
+import { CONTACT_EMAIL } from '../data/links';
 
 const memberTpl = (n: number) => ({
   photo: `Foto ${n}`,
@@ -17,7 +18,6 @@ export const pt: Dict = {
     process: 'Processo',
     team: 'Equipe',
     cta: 'Fale com a gente',
-    switchHref: 'en/',
     switchText: 'EN',
     switchAria: 'Read this site in English',
     switchLang: 'en',
@@ -77,20 +77,23 @@ export const pt: Dict = {
   jobs: {
     title: 'Trabalhe conosco',
     text: 'No momento não temos vagas abertas, mas queremos conhecer gente talentosa. Mande seu portfólio e conte o que você gostaria de criar com a gente.',
-    email: '[vagas@seudominio.com]',
     cta: 'Enviar portfólio',
   },
   contact: {
     title: 'Vamos conversar',
     text: 'Parcerias, imprensa, publicação ou vagas: escreva para o estúdio e responderemos o quanto antes.',
-    email: '[contato@seudominio.com]',
     follow: 'Siga o estúdio',
     form: {
       name: 'Seu nome',
       email: 'E-mail',
       message: 'Mensagem',
+      consentBefore: 'Li e concordo com o ',
+      consentLink: 'Aviso de Privacidade',
+      consentAfter: '.',
       send: 'Enviar mensagem',
-      pending: 'Este formulário ainda não está conectado a um serviço de envio. Escreva para o e-mail ao lado.',
+      sending: 'Enviando…',
+      success: 'Mensagem enviada! Responderemos em breve.',
+      errorBefore: 'Não foi possível enviar agora. Tente de novo ou escreva para ',
     },
   },
   footer: {
@@ -99,5 +102,77 @@ export const pt: Dict = {
     studio: 'Estúdio',
     jobs: 'Trabalhe conosco',
     contact: 'Contato',
+    privacy: 'Privacidade',
+  },
+  privacy: {
+    title: 'Aviso de Privacidade',
+    updated: 'Última atualização: 15 de dezembro de 2026',
+    sections: [
+      {
+        title: 'Quem somos',
+        paragraphs: [
+          `Este site é mantido pela CrimsonForge Interactive, estúdio de jogos digitais. Para qualquer assunto sobre privacidade e dados pessoais, escreva para ${CONTACT_EMAIL}.`,
+        ],
+      },
+      {
+        title: 'Quais dados tratamos',
+        paragraphs: [
+          'Tratamos apenas o que você nos envia de forma voluntária:',
+        ],
+        list: [
+          'Formulário de contato e e-mail: nome, endereço de e-mail e o conteúdo da mensagem. Usamos esses dados somente para responder você.',
+          'Navegação: este site não usa cookies, não usa ferramentas de análise ou de publicidade e não acompanha o que cada visitante faz. As fontes de texto são servidas pelo próprio site, sem requisições a terceiros.',
+          'Registros técnicos: o provedor de hospedagem pode guardar dados técnicos de acesso, como endereço IP e horário da visita, por segurança e para o funcionamento do serviço.',
+        ],
+      },
+      {
+        title: 'Para que usamos e em que base legal',
+        paragraphs: [
+          'Usamos seus dados para ler e responder mensagens, propostas de parceria, pedidos de imprensa e candidaturas. A base legal é o seu consentimento, dado ao marcar a caixa do formulário, ou o seu pedido de contato com o estúdio (Lei Geral de Proteção de Dados, LGPD, art. 7º). Não vendemos seus dados e não os usamos para publicidade.',
+        ],
+      },
+      {
+        title: 'Com quem compartilhamos',
+        paragraphs: [
+          'Apenas com quem faz o site funcionar: o provedor de hospedagem e o serviço que entrega as mensagens do formulário ao e-mail do estúdio. Eles tratam os dados só para essa finalidade.',
+        ],
+      },
+      {
+        title: 'Por quanto tempo guardamos',
+        paragraphs: [
+          'Guardamos as mensagens pelo tempo necessário para atender ao seu contato e para cumprir obrigações legais. Você pode pedir a exclusão a qualquer momento.',
+        ],
+      },
+      {
+        title: 'Seus direitos',
+        paragraphs: [
+          'Pela LGPD (art. 18), você pode pedir, a qualquer momento:',
+        ],
+        list: [
+          'confirmação de que tratamos seus dados e acesso a eles;',
+          'correção de dados incompletos ou desatualizados;',
+          'anonimização, bloqueio ou eliminação dos dados;',
+          'portabilidade, informação sobre compartilhamento e revogação do consentimento.',
+        ],
+      },
+      {
+        title: 'Como exercer seus direitos',
+        paragraphs: [
+          `Escreva para ${CONTACT_EMAIL}. Se achar que seus dados foram tratados de forma inadequada, você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).`,
+        ],
+      },
+      {
+        title: 'Links para outros sites',
+        paragraphs: [
+          'Este site tem links para Steam, itch.io, Instagram, X, YouTube e Discord. Cada um tem a própria política de privacidade, e não controlamos o que fazem com seus dados.',
+        ],
+      },
+      {
+        title: 'Mudanças neste aviso',
+        paragraphs: [
+          'Se algo mudar, atualizamos esta página e a data no topo.',
+        ],
+      },
+    ],
   },
 };
