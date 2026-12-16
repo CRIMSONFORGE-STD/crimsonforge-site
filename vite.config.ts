@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// Duas entradas HTML (/ em português e /en/ em inglês). Cada uma monta o mesmo
-// <App> com um idioma diferente. `base: './'` deixa o build funcionar em
-// qualquer hospedagem estática, inclusive em subpastas.
+// Entradas HTML: início e aviso de privacidade, em português (/) e inglês (/en/).
+// Cada uma monta o mesmo <App> com idioma e página diferentes (atributos data-* do #root).
+// `base: './'` deixa o build funcionar em qualquer hospedagem estática, inclusive em subpastas.
 export default defineConfig({
   base: './',
   plugins: [react()],
@@ -14,6 +14,8 @@ export default defineConfig({
       input: {
         pt: 'index.html',
         en: 'en/index.html',
+        ptPrivacy: 'privacidade/index.html',
+        enPrivacy: 'en/privacy/index.html',
       },
     },
   },

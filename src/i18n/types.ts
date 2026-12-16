@@ -1,4 +1,5 @@
 export type Lang = 'pt' | 'en';
+export type Page = 'home' | 'privacy';
 
 export interface Game {
   art: string;
@@ -27,6 +28,12 @@ export interface Member {
   bio: string;
 }
 
+export interface PrivacySection {
+  title: string;
+  paragraphs: string[];
+  list?: string[];
+}
+
 /** Todos os textos visíveis do site. Se faltar uma chave em um idioma, o TypeScript avisa. */
 export interface Dict {
   nav: {
@@ -38,12 +45,13 @@ export interface Dict {
     process: string;
     team: string;
     cta: string;
-    switchHref: string;
     switchText: string;
     switchAria: string;
     switchLang: string;
   };
   brandLogoAlt: string;
+  /** Selo exibido em links que ainda não existem. */
+  soon: string;
   hero: {
     titleStart: string;
     titleAccent: string;
@@ -62,18 +70,22 @@ export interface Dict {
   };
   process: { title: string; steps: Step[] };
   team: { title: string; members: Member[] };
-  jobs: { title: string; text: string; email: string; cta: string };
+  jobs: { title: string; text: string; cta: string };
   contact: {
     title: string;
     text: string;
-    email: string;
     follow: string;
     form: {
       name: string;
       email: string;
       message: string;
+      consentBefore: string;
+      consentLink: string;
+      consentAfter: string;
       send: string;
-      pending: string;
+      sending: string;
+      success: string;
+      errorBefore: string;
     };
   };
   footer: {
@@ -82,5 +94,11 @@ export interface Dict {
     studio: string;
     jobs: string;
     contact: string;
+    privacy: string;
+  };
+  privacy: {
+    title: string;
+    updated: string;
+    sections: PrivacySection[];
   };
 }
