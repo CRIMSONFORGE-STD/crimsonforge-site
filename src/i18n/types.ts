@@ -1,0 +1,86 @@
+export type Lang = 'pt' | 'en';
+
+export interface Game {
+  art: string;
+  status: string;
+  name: string;
+  tagline: string;
+  meta: string;
+  /** Botões do card (Steam, itch.io, ...). Vazio enquanto o jogo não tem página de loja. */
+  links: { label: string; href: string }[];
+}
+
+export interface Pillar {
+  title: string;
+  text: string;
+}
+
+export interface Step {
+  title: string;
+  text: string;
+}
+
+export interface Member {
+  photo: string;
+  name: string;
+  role: string;
+  bio: string;
+}
+
+/** Todos os textos visíveis do site. Se faltar uma chave em um idioma, o TypeScript avisa. */
+export interface Dict {
+  nav: {
+    ariaLabel: string;
+    menuOpen: string;
+    menuClose: string;
+    games: string;
+    studio: string;
+    process: string;
+    team: string;
+    cta: string;
+    switchHref: string;
+    switchText: string;
+    switchAria: string;
+    switchLang: string;
+  };
+  brandLogoAlt: string;
+  hero: {
+    titleStart: string;
+    titleAccent: string;
+    text: string;
+    seeGames: string;
+    contact: string;
+    logoAlt: string;
+  };
+  games: { title: string; lead: string; items: Game[] };
+  studio: {
+    titleStart: string;
+    titleAccent: string;
+    p1: string;
+    p2: string;
+    pillars: Pillar[];
+  };
+  process: { title: string; steps: Step[] };
+  team: { title: string; members: Member[] };
+  jobs: { title: string; text: string; email: string; cta: string };
+  contact: {
+    title: string;
+    text: string;
+    email: string;
+    follow: string;
+    form: {
+      name: string;
+      email: string;
+      message: string;
+      send: string;
+      pending: string;
+    };
+  };
+  footer: {
+    rights: string;
+    games: string;
+    studio: string;
+    jobs: string;
+    contact: string;
+  };
+}
