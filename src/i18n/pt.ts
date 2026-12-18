@@ -38,6 +38,7 @@ export const pt: Dict = {
     items: [
       {
         art: 'Arte em breve',
+        artAlt: 'Tony, um cachorro branco de coleira azul, olhando para uma escada de pedras flutuantes que sobe em direção a uma luz.',
         status: 'Em desenvolvimento',
         name: 'Stairway to Tony',
         tagline:
@@ -72,7 +73,7 @@ export const pt: Dict = {
     title: 'Quem forja',
     members: [
       { ...memberTpl(1), name: 'Márcio Bueno', role: 'Cofundador e Desenvolvedor', bio: 'Amo jogos e minha vontade é contribuir com a indústria de games. Gosto de diversos tipos de jogos, mas sem dúvida RPG é meu gênero favorito e minha franquia de jogos favorita é Yakuza.' },
-      { ...memberTpl(2), name: 'André Ramos', role: 'Cofundador e Desenvolvedor' },
+      { ...memberTpl(2), name: 'André Ramos', role: 'Cofundador e Desenvolvedor', bio: 'Jogo videogame desde pequeno; essa é uma paixão que me acompanha desde a infância. Tenho vontade de, um dia, desenvolver um jogo que possa chamar de meu. Além disso, sou um grande fã de jogos de RPG.' },
     ],
   },
   jobs: {

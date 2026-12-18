@@ -38,6 +38,7 @@ export const en: Dict = {
     items: [
       {
         art: 'Art coming soon',
+        artAlt: 'Tony, a white dog with a blue collar, looking up at a stairway of floating stones that rises toward a glowing light.',
         status: 'In development',
         name: 'Stairway to Tony',
         tagline:
@@ -72,7 +73,7 @@ export const en: Dict = {
     title: 'Who forges',
     members: [
       { ...memberTpl(1), name: 'Márcio Bueno', role: 'Co-Founder & Developer', bio: 'I love games and I want to contribute to the games industry. I enjoy many kinds of games, but RPG is without a doubt my favorite genre, and my favorite game franchise is Yakuza.' },
-      { ...memberTpl(2), name: 'André Ramos', role: 'Co-Founder & Developer' },
+      { ...memberTpl(2), name: 'André Ramos', role: 'Co-Founder & Developer', bio: "I've played video games since I was a kid; it's a passion that has stayed with me since childhood. One day, I want to develop a game I can call my own. I'm also a big fan of RPGs." },
     ],
   },
   jobs: {
