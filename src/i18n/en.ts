@@ -71,8 +71,8 @@ export const en: Dict = {
   team: {
     title: 'Who forges',
     members: [
-      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Co-Founder & Lead Developer/Artist', bio: 'Co-founder of the studio and developer/artist.' },
-      { ...memberTpl(2), name: 'André Ramos', role: 'Co-Founder & Lead Game Designer' },
+      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Co-Founder & Developer', bio: 'I love games and I want to contribute to the games industry. I enjoy many kinds of games, but RPG is without a doubt my favorite genre, and my favorite game franchise is Yakuza.' },
+      { ...memberTpl(2), name: 'André Ramos', role: 'Co-Founder & Developer' },
     ],
   },
   jobs: {

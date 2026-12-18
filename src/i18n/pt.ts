@@ -71,8 +71,8 @@ export const pt: Dict = {
   team: {
     title: 'Quem forja',
     members: [
-      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Cofundador e Lead Developer/Artist', bio: 'Cofundador do estúdio e desenvolvedor/artista.' },
-      { ...memberTpl(2), name: 'André Ramos', role: 'Cofundador e Lead Game Designer' },
+      { ...memberTpl(1), name: 'Márcio Bueno', role: 'Cofundador e Desenvolvedor', bio: 'Amo jogos e minha vontade é contribuir com a indústria de games. Gosto de diversos tipos de jogos, mas sem dúvida RPG é meu gênero favorito e minha franquia de jogos favorita é Yakuza.' },
+      { ...memberTpl(2), name: 'André Ramos', role: 'Cofundador e Desenvolvedor' },
     ],
   },
   jobs: {
