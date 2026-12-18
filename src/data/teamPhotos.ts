@@ -1,4 +1,5 @@
 import marcio from '../assets/marcio-bueno.webp';
+import andre from '../assets/andre-ramos.webp';
 
 /**
  * Fotos da equipe, na mesma ordem de `team.members` nos textos (pt.ts / en.ts).
@@ -6,5 +7,5 @@ import marcio from '../assets/marcio-bueno.webp';
  */
 export const TEAM_PHOTOS: readonly (string | null)[] = [
   marcio, // Márcio Bueno
-  null, // André Ramos
+  andre, // André Ramos
 ];
