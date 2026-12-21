@@ -34,7 +34,7 @@ export const pt: Dict = {
   },
   games: {
     title: 'Nossos jogos',
-    lead: 'Estamos forjando nosso primeiro jogo. Acompanhe o desenvolvimento.',
+    lead: 'Estamos forjando nossos primeiros jogos. Acompanhe o desenvolvimento.',
     items: [
       {
         art: 'Arte em breve',
@@ -44,6 +44,15 @@ export const pt: Dict = {
         tagline:
           'Um jogo de plataforma 2D de precisão em homenagem aos cachorros: cada salto exige exatidão e cada queda é só mais uma tentativa.',
         meta: 'Plataforma de precisão 2D · PC',
+        links: [],
+      },
+      {
+        art: 'Arte em breve',
+        status: 'Em protótipo',
+        name: 'Red Moon Project',
+        tagline:
+          'Um boomer shooter de faroeste pós-apocalíptico com horror cósmico: sobreviva a hordas cada vez maiores num deserto onde algo caiu do céu e está deformando a realidade.',
+        meta: 'FPS de hordas · PC · Título provisório',
         links: [],
       },
     ],

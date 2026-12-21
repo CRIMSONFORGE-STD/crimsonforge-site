@@ -15,7 +15,7 @@ export function Games({ t }: { t: Dict }) {
           return (
             <article className="card" key={g.name}>
               <div className="slot">
-                {cover ? <img src={cover} alt={g.artAlt} width={1280} height={800} loading="lazy" /> : g.art}
+                {cover ? <img src={cover} alt={g.artAlt ?? g.name} width={1280} height={800} loading="lazy" /> : g.art}
               </div>
               <div className="card-body">
                 <span className="status">{g.status}</span>

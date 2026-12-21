@@ -6,4 +6,5 @@ import stairwayToTony from '../assets/stairway-to-tony-capa.webp';
  */
 export const GAME_COVERS: readonly (string | null)[] = [
   stairwayToTony, // Stairway to Tony
+  null, // Red Moon Project (título provisório)
 ];
