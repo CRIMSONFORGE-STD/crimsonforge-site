@@ -4,8 +4,8 @@ export type Page = 'home' | 'privacy';
 export interface Game {
   /** Texto do espaço reservado, mostrado enquanto o jogo não tem capa. */
   art: string;
-  /** Descrição da capa para leitores de tela (usada quando há capa). */
-  artAlt: string;
+  /** Descrição da capa para leitores de tela (só para jogos com capa). */
+  artAlt?: string;
   status: string;
   name: string;
   tagline: string;

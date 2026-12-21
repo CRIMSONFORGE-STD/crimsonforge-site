@@ -34,7 +34,7 @@ export const en: Dict = {
   },
   games: {
     title: 'Our games',
-    lead: "We're forging our first game. Follow its development.",
+    lead: "We're forging our first games. Follow their development.",
     items: [
       {
         art: 'Art coming soon',
@@ -44,6 +44,15 @@ export const en: Dict = {
         tagline:
           'A 2D precision platformer that pays tribute to dogs: every jump demands accuracy, and every fall is just another attempt.',
         meta: '2D precision platformer · PC',
+        links: [],
+      },
+      {
+        art: 'Art coming soon',
+        status: 'In prototype',
+        name: 'Red Moon Project',
+        tagline:
+          'A post-apocalyptic western boomer shooter with cosmic horror: survive ever-growing hordes in a desert where something fell from the sky and is warping reality.',
+        meta: 'Horde FPS · PC · Working title',
         links: [],
       },
     ],
