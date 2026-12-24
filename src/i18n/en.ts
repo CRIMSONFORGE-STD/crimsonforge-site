@@ -71,6 +71,7 @@ export const en: Dict = {
   },
   process: {
     title: 'How we forge a game',
+    mascotAlt: 'Brasinha, the studio mascot: a glowing coal with a flame on its head, hammering hot iron on an anvil.',
     steps: [
       { title: 'Heat', text: 'We explore ideas, references and the feeling the game should evoke.' },
       { title: 'Hammer', text: 'We build playable prototypes and test what really works.' },

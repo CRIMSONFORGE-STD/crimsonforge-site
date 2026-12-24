@@ -71,6 +71,7 @@ export const pt: Dict = {
   },
   process: {
     title: 'Como forjamos um jogo',
+    mascotAlt: 'Brasinha, o mascote do estúdio: um carvão em brasa com chama na cabeça, martelando ferro quente numa bigorna.',
     steps: [
       { title: 'Aquecer', text: 'Exploramos ideias, referências e o sentimento que o jogo deve provocar.' },
       { title: 'Martelar', text: 'Montamos protótipos jogáveis e testamos o que funciona de verdade.' },
