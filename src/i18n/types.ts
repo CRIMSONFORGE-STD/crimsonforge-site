@@ -71,7 +71,7 @@ export interface Dict {
     p2: string;
     pillars: Pillar[];
   };
-  process: { title: string; steps: Step[] };
+  process: { title: string; mascotAlt: string; steps: Step[] };
   team: { title: string; members: Member[] };
   jobs: { title: string; text: string; cta: string };
   contact: {

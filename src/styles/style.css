@@ -170,6 +170,10 @@ h3 { font-weight: 800; }
 .pillar p { color: var(--text-2); font-size: 16px; }
 
 /* ---------- Processo ---------- */
+.process-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 40px; }
+/* Mascote em pixel art de 36×22: a largura fica em múltiplos de 36 para os pixels não borrarem.
+   A margem negativa anula o espaço da seção (40px) e a linha vazia do desenho, e apoia a bigorna na linha das etapas. */
+.mascot { flex: none; display: block; width: 216px; height: auto; margin-bottom: -46px; }
 .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 24px; }
 .step { display: flex; flex-direction: column; gap: 10px; padding-top: 20px; border-top: 3px solid var(--crimson); }
 .step:nth-child(even) { border-top-color: var(--text); }
@@ -262,6 +266,7 @@ h3 { font-weight: 800; }
 }
 
 @media (max-width: 600px) {
+  .mascot { width: 144px; margin-bottom: -44px; }
   .brand-name { font-size: 22px; }
   .btn { width: 100%; }
   .hero-actions { width: 100%; }
